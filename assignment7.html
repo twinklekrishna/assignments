@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <input id="inputArray" placeholder="Enter numbers (e.g. 1,2,3,4)">
+  <button onclick="filterEven()">Get Even Numbers</button>
+  <p id="output"></p>
+  <script>
+    function filterEven() {
+      const input = document.getElementById("inputArray").value;
+      const numbers = input.split(',').map(Number); 
+      const evenNumbers = numbers.filter(n => n % 2 === 0);
+      document.getElementById("output").innerText = evenNumbers;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numbers from 1 to 10</title>
+</head>
+<body>
+
+<h2>Numbers from 1 to 10:</h2>
+<ul id="numberList"></ul>
+
+<script>
+    let x = 1;  
+    let y = 10; 
+    let z = 1;  
+    
+    
+    for (let i = x; i <= y; i += z) {
+        let listItem = document.createElement("li");
+        listItem.textContent = i;
+        document.getElementById("numberList").appendChild(listItem); 
+    }
+</script>
+
+</body>
+</html>

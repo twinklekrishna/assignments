@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>Merge Two Arrays</h3>
+  <input id="array1" placeholder="Enter first array (e.g. 1,2)">
+  <br><br>
+  <input id="array2" placeholder="Enter second array (e.g. 3,4)">
+  <br><br>
+  <button onclick="merge()">Merge Arrays</button>
+  <p><strong>Result:</strong> <span id="output"></span></p>
+  <script>
+    function merge() {
+      const input1 = document.getElementById("array1").value;
+      const input2 = document.getElementById("array2").value;
+      const a = input1.split(',').map(Number);
+      const b = input2.split(',').map(Number);
+      const result = [...a, ...b];
+      document.getElementById("output").innerText = JSON.stringify(result);
+    }
+  </script>
+</body>
+</html>

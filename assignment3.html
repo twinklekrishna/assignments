@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Largest Number</title>
+</head>
+<body>
+
+<h2>Find the Largest Number</h2>
+<input type="text" id="numbers" placeholder="Enter numbers separated by commas">
+<button onclick="findLargest()">Find Largest</button>
+<p id="result"></p>
+<script>
+    function findLargest() {
+        let numbers = document.getElementById("numbers").value.split(',').map(Number);
+        let largest = Math.max(...numbers);
+        document.getElementById("result").textContent = "Largest: " + largest;
+    }
+</script>
+</body>
+</html>

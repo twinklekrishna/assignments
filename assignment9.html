@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <input id="nameInput" placeholder="Enter your name">
+  <button onclick="showGreeting()">Greet</button>
+  <p id="output"></p>
+  <script>
+    const greet = name => `Hello, ${name}`;
+    function showGreeting() {
+      const name = document.getElementById("nameInput").value;
+      const message = greet(name);
+      document.getElementById("output").innerText = message;
+    }
+  </script>
+</body>
+</html>

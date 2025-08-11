@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <button onclick="showMessage()">Show Message</button>
+  <p id="output"></p>
+  <script>
+    function showMessage() {
+      const name = "Alice";
+      const msg = `Hello ${name}, welcome!`;
+      document.getElementById("output").innerText = msg;
+    }
+  </script>
+</body>
+</html>
